@@ -1,0 +1,281 @@
+/* --- CSS Bổ sung cho Form Đăng ký --- */
+.body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  overflow-x: hidden;
+}
+
+/* --- Flexbox cho Menu --- */
+.navbar-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 5%;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.menu-list {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 25px;
+}
+
+.menu-list a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  position: relative;
+  padding-bottom: 5px;
+}
+
+/* Hiệu ứng gạch chân chạy khi hover */
+.menu-list a::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #dc3545;
+  transition: width 0.3s ease;
+}
+
+.menu-list a:hover::after {
+  width: 100%;
+}
+
+.menu-list a.active {
+  color: #dc3545;
+}
+
+/* --- Thanh tìm kiếm bo góc viên thuốc --- */
+.search-group {
+  display: flex;
+  align-items: center;
+}
+
+.search-group input {
+  padding: 8px 20px;
+  border: none;
+  background: #f1f1f1;
+  outline: none;
+  border-radius: 50px 0 0 50px; /* Bo tròn trái */
+  width: 200px;
+}
+
+.search-group button {
+  padding: 8px 20px;
+  background: #999;
+  color: white;
+  border: none;
+  border-radius: 0 50px 50px 0; /* Bo tròn phải */
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.search-group button:hover {
+  background: #666;
+}
+
+.cart-icon {
+  margin-left: 15px;
+  font-size: 22px;
+  cursor: pointer;
+}
+/* Style dành cho form Đăng Nhập */
+.login-section .form-control:focus {
+  box-shadow: none; /* Bỏ viền xanh khi nhấn vào ô nhập */
+}
+
+.login-section .input-group {
+  background-color: #fff;
+  transition: border-color 0.3s ease;
+}
+
+/* Hiệu ứng khi focus vào ô nhập */
+.login-section .input-group:focus-within {
+  border-color: #000 !important;
+}
+
+/* Nút mạng xã hội */
+.login-section .btn-outline-secondary {
+  border-color: #e0e0e0;
+  color: #000;
+}
+
+.login-section .btn-outline-secondary:hover {
+  background-color: #f8f9fa;
+  border-color: #ccc;
+  color: #000;
+}
+
+/* Tinh chỉnh checkbox */
+.login-section .form-check-input:checked {
+  background-color: #000;
+  border-color: #000;
+}
+
+/* Gạch ngang phân cách */
+hr {
+  border-top: 1px solid #ccc;
+  opacity: 1;
+}
+/* =========================================
+   PHẦN FOOTER (CHÂN TRANG)
+   ========================================= */
+
+/* Nền và cài đặt chung cho footer */
+.footer-section {
+  background-color: #1a202c; /* Màu xanh đen đậm */
+  font-size: 14px;
+}
+
+/* Các đường link trong footer */
+.footer-link {
+  color: #a0aec0; /* Màu xám sáng */
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+/* Hiệu ứng khi di chuột vào link */
+.footer-link:hover {
+  color: #ffffff;
+  padding-left: 5px; /* Đẩy nhẹ chữ sang phải */
+}
+
+/* Tùy chỉnh ô nhập liệu (Input) cho trong suốt */
+.footer-input {
+  background-color: transparent !important;
+  border: 1px solid #4a5568;
+  color: white !important;
+}
+
+.footer-input::placeholder {
+  color: #a0aec0; /* Màu chữ gợi ý */
+}
+
+.footer-input:focus {
+  border-color: #fff;
+  box-shadow: none;
+}
+
+/* Tạo đường kẻ dọc ngăn cách các cột (Chỉ hiện trên máy tính) */
+@media (min-width: 768px) {
+  .border-end-secondary {
+    border-right: 1px solid #2d3748; /* Màu đường kẻ mờ */
+  }
+}
+/* --- 1. HÌNH NỀN MỀM MẠI --- */
+.login-section {
+  /* Tạo màu nền chuyển sắc nhẹ nhàng (Gradient) */
+  background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+  min-height: 80vh; /* Đảm bảo chiều cao đủ lớn */
+  display: flex;
+  align-items: center; /* Căn giữa theo chiều dọc nếu màn hình cao */
+}
+
+/* --- 2. HIỆU ỨNG XUẤT HIỆN CHO KHUNG ĐĂNG NHẬP --- */
+/* Định nghĩa chuyển động: Trượt từ dưới lên và hiện rõ dần */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.login-section .col-md-5 {
+  /* Áp dụng chuyển động vừa tạo */
+  animation: fadeInUp 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Thêm bóng đổ nhẹ cho khung để tạo độ nổi */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08) !important;
+  border: 1px solid rgba(0, 0, 0, 0.05) !important;
+  transition: transform 0.3s ease;
+}
+
+/* Hiệu ứng khi di chuột vào cả khung lớn (Optional: làm khung nổi lên xíu) */
+.login-section .col-md-5:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* --- 3. HIỆU ỨNG Ô NHẬP LIỆU (INPUT) --- */
+.input-group {
+  transition: all 0.3s ease;
+  border: 1px solid #dee2e6;
+}
+
+.input-group-text,
+.form-control {
+  background-color: transparent !important; /* Để nền input trong suốt */
+}
+
+.input-group-text i {
+  transition: color 0.3s ease;
+}
+
+/* Khi người dùng click vào ô input */
+.input-group:focus-within {
+  border-color: #000 !important; /* Đổi viền sang đen */
+  box-shadow: 0 0 0 4px rgba(0, 0, 0, 0.05); /* Thêm viền mờ xung quanh */
+}
+
+/* Icon đổi màu đen đậm khi focus */
+.input-group:focus-within .input-group-text i {
+  color: #000 !important;
+}
+
+/* --- 4. HIỆU ỨNG NÚT BẤM (BUTTONS) --- */
+
+/* Nút Đăng Nhập chính */
+.btn-dark {
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-dark:hover {
+  transform: translateY(-2px); /* Nhảy lên nhẹ */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3); /* Đổ bóng */
+  background-color: #222; /* Màu đen đậm hơn chút */
+}
+
+.btn-dark:active {
+  transform: translateY(0); /* Ấn xuống khi click */
+}
+
+/* Nút Google / Facebook */
+.btn-outline-secondary {
+  transition: all 0.3s ease;
+  border-color: #eee;
+  background-color: #f8f9fa;
+}
+
+.btn-outline-secondary:hover {
+  background-color: #fff;
+  border-color: #ccc;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  color: #000; /* Chữ đậm hơn */
+}
+
+/* Icon trong nút social có màu riêng cho đẹp */
+.fa-google {
+  color: #db4437; /* Màu đỏ Google */
+}
+.fa-facebook {
+  color: #4267b2; /* Màu xanh Facebook */
+}
+
+/* --- 5. LINK QUÊN MẬT KHẨU --- */
+.text-decoration-none:hover {
+  text-decoration: underline !important;
+  color: #000 !important;
+}

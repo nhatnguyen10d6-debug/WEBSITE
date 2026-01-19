@@ -1,0 +1,223 @@
+.body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  overflow-x: hidden;
+}
+
+/* --- Flexbox cho Menu --- */
+.navbar-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 5%;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.menu-list {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 25px;
+}
+
+.menu-list a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  position: relative;
+  padding-bottom: 5px;
+}
+
+/* Hiệu ứng gạch chân chạy khi hover */
+.menu-list a::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #dc3545;
+  transition: width 0.3s ease;
+}
+
+.menu-list a:hover::after {
+  width: 100%;
+}
+
+.menu-list a.active {
+  color: #dc3545;
+}
+
+/* --- Thanh tìm kiếm bo góc viên thuốc --- */
+.search-group {
+  display: flex;
+  align-items: center;
+}
+
+.search-group input {
+  padding: 8px 20px;
+  border: none;
+  background: #f1f1f1;
+  outline: none;
+  border-radius: 50px 0 0 50px; /* Bo tròn trái */
+  width: 200px;
+}
+
+.search-group button {
+  padding: 8px 20px;
+  background: #999;
+  color: white;
+  border: none;
+  border-radius: 0 50px 50px 0; /* Bo tròn phải */
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.search-group button:hover {
+  background: #666;
+}
+
+.cart-icon {
+  margin-left: 15px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.register-section {
+  background-color: #ffffff;
+}
+
+/* Tùy chỉnh input group để bỏ viền mặc định của Bootstrap khi focus */
+.register-section .input-group:focus-within {
+  border-color: #000 !important;
+  box-shadow: 0 0 0 0.1rem rgba(0, 0, 0, 0.1);
+}
+
+.register-section .form-control:focus {
+  box-shadow: none;
+}
+
+/* Nút bấm mạng xã hội */
+.register-section .btn-outline-secondary {
+  border-color: #ddd;
+  color: #333;
+}
+
+/* Responsive cho mobile */
+@media (max-width: 768px) {
+  .register-section .container {
+    padding: 0 20px;
+  }
+}
+/* =========================================
+   PHẦN FOOTER (CHÂN TRANG)
+   ========================================= */
+
+/* Nền và cài đặt chung cho footer */
+.footer-section {
+  background-color: #1a202c; /* Màu xanh đen đậm */
+  font-size: 14px;
+}
+
+/* Các đường link trong footer */
+.footer-link {
+  color: #a0aec0; /* Màu xám sáng */
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+/* Hiệu ứng khi di chuột vào link */
+.footer-link:hover {
+  color: #ffffff;
+  padding-left: 5px; /* Đẩy nhẹ chữ sang phải */
+}
+
+/* Tùy chỉnh ô nhập liệu (Input) cho trong suốt */
+.footer-input {
+  background-color: transparent !important;
+  border: 1px solid #4a5568;
+  color: white !important;
+}
+
+.footer-input::placeholder {
+  color: #a0aec0; /* Màu chữ gợi ý */
+}
+
+.footer-input:focus {
+  border-color: #fff;
+  box-shadow: none;
+}
+
+/* Tạo đường kẻ dọc ngăn cách các cột (Chỉ hiện trên máy tính) */
+@media (min-width: 768px) {
+  .border-end-secondary {
+    border-right: 1px solid #2d3748; /* Màu đường kẻ mờ */
+  }
+}
+/* --- CODE THÊM CHO TRANG ĐĂNG KÝ --- */
+
+/* 1. Nền và layout */
+.register-section {
+  /* Dùng chung gradient với trang đăng nhập */
+  background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+  min-height: 90vh; /* Cao hơn chút vì form dài hơn */
+  display: flex;
+  align-items: center;
+}
+
+/* 2. Hiệu ứng xuất hiện (Fade In Up) */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.register-section .col-md-5 {
+  animation: fadeInUp 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08) !important;
+  border: 1px solid rgba(0, 0, 0, 0.05) !important;
+  transition: transform 0.3s ease;
+}
+
+.register-section .col-md-5:hover {
+  transform: translateY(-5px); /* Nổi lên khi di chuột vào khung */
+}
+
+/* 3. Hiệu ứng các ô Input */
+.register-section .input-group {
+  transition: all 0.3s ease;
+  border: 1px solid #dee2e6;
+  background-color: #fff;
+}
+
+.register-section .input-group:focus-within {
+  border-color: #000 !important;
+  box-shadow: 0 0 0 4px rgba(0, 0, 0, 0.05);
+}
+
+.register-section .input-group-text i {
+  transition: color 0.3s ease;
+  color: #6c757d;
+}
+
+.register-section .input-group:focus-within .input-group-text i {
+  color: #000; /* Icon chuyển đen khi nhập */
+}
+
+/* 4. Hiệu ứng nút Tạo tài khoản */
+.register-section .btn-dark {
+  transition: all 0.3s ease;
+}
+
+.register-section .btn-dark:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  background-color: #222;
+}

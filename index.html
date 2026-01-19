@@ -1,0 +1,426 @@
+<!Doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Giao diện đơn giản</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+
+  <body>
+    <nav class="navbar-container">
+      <div class="logo">
+        <img
+          src="images/Xám than và Màu be Đơn giản & Vòng tròn Sự kiện Cờ vua Biểu trưng (1) 1 (1).png"
+          alt="Logo"
+        />
+      </div>
+
+      <ul class="menu-list">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="donam.html">Đồ Nam</a></li>
+        <li><a href="donu.html">Đồ Nữ</a></li>
+        <li><a href="dobetrai.html">Đồ Bé Trai</a></li>
+        <li><a href="dobegai.html">Đồ Bé Gái</a></li>
+      </ul>
+        <div class="search-group">
+          <input type="text" placeholder="Bạn Muốn Tìm gì..." />
+           <button>Tìm Kiếm</button>
+           <div class="d-flex align-items-center gap-3 ms-3">
+           <div class="dropdown">
+             <span
+                 class="cart-icon"
+                 id="userMenu"
+                 data-bs-toggle="dropdown"
+                 aria-expanded="false"
+                 style="cursor: pointer"
+             >
+             <i class="fa-regular fa-circle-user"></i>
+             </span>
+             <ul
+              class="dropdown-menu dropdown-menu-end shadow border-0"
+               aria-labelledby="userMenu">
+             <li><h6 class="dropdown-header">Xin chào!</h6></li>
+             <li>
+             <a class="dropdown-item" href="dangnhap.html"
+             ><i class="fas fa-sign-in-alt me-2"></i>Đăng nhập</a>
+              </li>
+             <li>
+            <a class="dropdown-item" href="dangki.html"
+            ><i class="fas fa-user-plus me-2"></i>Đăng ký</a>
+            </li>
+          </ul>
+        </div>
+            <span class="cart-icon">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </span>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div class="banner-wrapper">
+      <img src="images/chào mừng.png" alt="Banner" />
+      <a href="#" class="btn-buy">MUA NGAY</a>
+    </div>
+
+    <section class="category-section py-5">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="section-title">Danh Mục Sản Phẩm</h2>
+          <p class="section-subtitle">
+            Khám phá các danh mục thời trang đa dạng với nhiều lựa chọn phong
+            phú
+          </p>
+        </div>
+
+        <div class="row g-3">
+          <div class="col-6 col-md-3">
+            <div class="cat-card">
+              <img src="images/image 77.png" alt="Nam" />
+              <div class="cat-info">
+                <h5>Thời Trang Nam</h5>
+                <span>Phong cách lịch lãm, hiện đại</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="cat-card">
+              <img src="images/image 78.png" alt="Nữ" />
+              <div class="cat-info">
+                <h5>Thời Trang Nữ</h5>
+                <span>Thanh lịch, quyến rũ</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="cat-card">
+              <img src="images/Union.png" alt="Bé Nam" />
+              <div class="cat-info">
+                <h5>Bé Nam</h5>
+                <span>Năng động, cá tính</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="cat-card">
+              <img src="images/image 80.png" alt="Bé Nữ" />
+              <div class="cat-info">
+                <h5>Bé Nữ</h5>
+                <span>Dễ thương, hiện đại</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="product-section py-5">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="section-title">Sản Phẩm Nổi Bật</h2>
+          <p class="section-subtitle">
+            Những sản phẩm được yêu thích nhất với chất lượng cao
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-sm-6 col-md-4">
+            <div class="product-card">
+              <div class="badge-custom badge-sale">SALE</div>
+              <div class="img-wrapper">
+                <img src="images/image 1.png" alt="Áo len" />
+              </div>
+              <div class="card-details">
+                <div class="color-options d-flex gap-2 mb-2">
+                  <img
+                    src="images/image 1.png"
+                    class="color-thumb rounded-circle"
+                    alt="Màu vàng"
+                  />
+                </div>
+                <h6 class="product-name">Áo len nam cổ tim AL13</h6>
+                <p class="product-price">244.300 ₫</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-4">
+            <div class="product-card">
+              <div class="badge-custom badge-new">NEW</div>
+              <div class="img-wrapper">
+                <img src="images/image 81.png" alt="Áo len nữ" />
+              </div>
+              <div class="card-details">
+                <div class="color-options d-flex gap-2 mb-2">
+                  <img
+                    src="images/image 82.png"
+                    class="color-thumb rounded-circle"
+                    alt="Màu xanh"
+                  />
+                  <img
+                    src="images/image 83.png"
+                    class="color-thumb rounded-circle"
+                    alt="Màu hồng"
+                  />
+                </div>
+                <h6 class="product-name">
+                  Áo len cao cấp dáng ôm vải len cổ tròn đan dây
+                </h6>
+                <p class="product-price">898.000 ₫</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-4">
+            <div class="product-card">
+              <div class="badge-custom badge-sale">SALE</div>
+              <div class="img-wrapper">
+                <img src="images/image 84.png" alt="Áo đôi" />
+              </div>
+              <div class="card-details">
+                <div class="color-options d-flex gap-2 mb-2">
+                  <img
+                    src="images/image 85.png"
+                    class="color-thumb rounded-circle"
+                    alt="Màu ghi"
+                  />
+                  <img
+                    src="images/image 86.png"
+                    class="color-thumb rounded-circle"
+                    alt="Màu đen"
+                  />
+                </div>
+                <h6 class="product-name">
+                  Áo len hình cún kèm khăn áo len nam nữ hotttrend
+                </h6>
+                <p class="product-price">599.000 ₫</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-4">
+            <div class="product-card">
+              <div class="img-wrapper">
+                <img src="images/image 87.png" alt="Vest bé trai" />
+              </div>
+              <div class="card-details">
+                <div class="color-options d-flex gap-2 mb-2">
+                  <img
+                    src="images/image 88.png"
+                    class="color-thumb rounded-circle"
+                    alt="Màu nâu"
+                  />
+                </div>
+                <h6 class="product-name">
+                  Set Đồ Vest Bé Trai Caro Kèm Nơ - Màu Nâu
+                </h6>
+                <p class="product-price">299.500 ₫</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-4">
+            <div class="product-card">
+              <div class="badge-custom badge-sale">SALE</div>
+              <div class="img-wrapper">
+                <img src="images/image 90.png" alt="Váy bé gái" />
+              </div>
+              <div class="card-details">
+                <div class="color-options d-flex gap-2 mb-2">
+                  <img
+                    src="images/image 91.png"
+                    class="color-thumb rounded-circle"
+                    alt="Xanh dương"
+                  />
+                  <img
+                    src="images/image 92.png"
+                    class="color-thumb rounded-circle"
+                    alt="Vàng"
+                  />
+                </div>
+                <h6 class="product-name">Váy hè bé gái lớn kẻ xanh đẹp</h6>
+                <p class="product-price">198.000 ₫</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-4">
+            <div class="product-card">
+              <div class="badge-custom badge-new">NEW</div>
+              <div class="img-wrapper">
+                <img src="images/image 94.png" alt="Đồng phục" />
+              </div>
+              <div class="card-details">
+                <div class="color-options d-flex gap-2 mb-2">
+                  <img
+                    src="images/image 95.png"
+                    class="color-thumb rounded-circle"
+                    alt="Đỏ"
+                  />
+                </div>
+                <h6 class="product-name">
+                  Bộ đồng phục bé trai & bé gái áo thun quần váy bí
+                </h6>
+                <p class="product-price">299.500 ₫</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="promo-section py-5">
+      <div class="container promo-container p-4 p-md-5">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <div class="promo-content">
+              <span class="badge rounded-pill bg-danger mb-3 px-3 py-2"
+                >KHUYẾN MÃI ĐẶC BIỆT</span
+              >
+              <h2 class="display-5 fw-bold mb-0">Giảm Giá Lên Đến</h2>
+              <h1 class="discount-text fw-bold">50%</h1>
+              <p class="description text-muted">
+                Nhân dịp khai trương cửa hàng mới, chúng tôi dành tặng khách
+                hàng chương trình giảm giá đặc biệt cho toàn bộ sản phẩm thời
+                trang.
+              </p>
+              <ul class="list-unstyled promo-features">
+                <li>
+                  <i class="bi bi-check2"></i> Miễn phí vận chuyển cho đơn hàng
+                  trên 300k
+                </li>
+                <li><i class="bi bi-check2"></i> Đổi trả trong 30 ngày</li>
+                <li><i class="bi bi-check2"></i> Tích điểm thành viên VIP</li>
+              </ul>
+              <div class="promo-buttons mt-4 d-flex gap-3">
+                <button class="btn btn-danger btn-lg px-4">Mua Ngay</button>
+                <button class="btn btn-outline-dark btn-lg px-4 bg-white">
+                  Xem Chi Tiết
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="image-gallery d-flex flex-column gap-3">
+              <div class="d-flex gap-3 h-50">
+                <div class="promo-img-wrapper flex-fill">
+                  <img
+                    src="images/Mask group.png"
+                    alt="Sơ mi"
+                    class="img-fluid rounded-4"
+                  />
+                </div>
+                <div class="promo-img-wrapper flex-fill">
+                  <img
+                    src="images/Mask group (1).png"
+                    alt="Váy biển"
+                    class="img-fluid rounded-4"
+                  />
+                </div>
+              </div>
+              <div class="promo-img-wrapper">
+                <img
+                  src="images/Frame 3.png"
+                  alt="Quần áo trẻ em"
+                  class="img-fluid rounded-4 w-100"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer-section text-white pt-5 pb-4 mt-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-5 mb-4 border-end-secondary pe-md-5">
+            <h5 class="fw-bold text-uppercase mb-3">Về chúng tôi</h5>
+            <p class="text-white-50">
+              VuongGroup - Khởi đầu niềm tin giải pháp Việt Nam 2022. Công ty Cổ
+              phần Thương mại và Dịch vụ VuongGroup được hình thành với sứ mệnh
+              cung cấp giải pháp hàng thời trang xuất khẩu uy tín.
+            </p>
+          </div>
+
+          <div class="col-md-3 mb-4 border-end-secondary ps-md-4">
+            <h5 class="fw-bold text-uppercase mb-3">Đường Dẫn</h5>
+            <ul class="list-unstyled">
+              <li class="mb-2">
+                <a href="#" class="footer-link"
+                  ><i class="fas fa-angle-right me-2"></i>Trang chủ</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#" class="footer-link"
+                  ><i class="fas fa-angle-right me-2"></i>Về chúng tôi</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#" class="footer-link"
+                  ><i class="fas fa-angle-right me-2"></i>Liên hệ</a
+                >
+              </li>
+              <li class="mb-2">
+                <a href="#" class="footer-link"
+                  ><i class="fas fa-angle-right me-2"></i>Tin tức</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-md-4 mb-4 ps-md-4">
+            <h5 class="fw-bold text-uppercase mb-3">Liên Hệ</h5>
+            <p class="text-white-50 mb-2">
+              <i class="fas fa-map-marker-alt me-2"></i> 12546 Trần Huy Liệu, Ba
+              Đình, HN
+            </p>
+            <p class="text-white-50 mb-2">
+              <i class="fas fa-phone-alt me-2"></i> +84 3634452558
+            </p>
+
+            <div class="input-group mt-3 mb-3">
+              <input
+                type="email"
+                class="form-control footer-input"
+                placeholder="Nhập email..."
+              />
+              <button class="btn btn-primary">
+                <i class="fas fa-paper-plane"></i>
+              </button>
+            </div>
+
+            <div class="d-flex gap-3 mt-3">
+              <a href="#" class="text-white fs-5"
+                ><i class="fab fa-facebook"></i
+              ></a>
+              <a href="#" class="text-white fs-5"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="text-white fs-5"
+                ><i class="fab fa-youtube"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mt-4 pt-3 border-top border-secondary">
+          <div class="col-12 text-center text-white-50">
+            <small>&copy; 2024 VuongGroup. All rights reserved.</small>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
